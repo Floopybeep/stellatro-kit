@@ -25,6 +25,7 @@ BOT_ALIASES = {
     "minimax": "bots.minimax_bot:MinimaxBot",
     "random": "bots.random_bot:SimpleBot",
     "greedy": "bots.greedy_bot:GreedyBot",
+    "mcts": "bots.MCTS_bot:MCTSBot",
 }
 
 
